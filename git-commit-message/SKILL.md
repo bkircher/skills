@@ -35,7 +35,13 @@ Run it from the target repository.
 Use plain engineering language. Prefer `infra`, `config`, `prod`, and `dev`
 when clear. Preserve exact names and repository terminology.
 
-Omit the body only for one small, self-explanatory change. Otherwise, use
-`Changes:` with only the necessary `- ` bullets. Do not repeat the subject or
-invent details. Omit periods on single-line bullets. Wrap at word boundaries
-and indent continuation lines by two spaces.
+Count changes by purpose:
+
+- If the subject fully explains one small change, omit the body.
+- If one change needs more explanation, write a short paragraph without
+  a heading or bullets. End each sentence with a period.
+- Use a `Changes:` list only when two or more distinct changes need separate
+  bullets. Omit periods on single-line bullets. Indent continuation
+  lines by two spaces.
+
+Do not repeat the subject or invent details. Wrap at word boundaries.

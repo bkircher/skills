@@ -37,7 +37,11 @@ when clear. Preserve exact names and repository terminology.
 
 Count changes by purpose:
 
-- If the subject fully explains one small change, omit the body.
+- For large or important changes, or a large diff, start the body with
+  a short paragraph explaining why the change is needed. Describe the
+  problem it solves or what it makes possible in one or two sentences.
+  Place this paragraph before any `Changes:` list.
+- Otherwise, if the subject fully explains one small change, omit the body.
 - If one change needs more explanation, write a short paragraph without
   a heading or bullets. End each sentence with a period.
 - Use a `Changes:` list only when two or more distinct changes need separate
